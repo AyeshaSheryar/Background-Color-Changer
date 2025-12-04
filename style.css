@@ -1,0 +1,25 @@
+.container{
+    flex-direction: column;   
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+h1{
+    text-align: center;
+    font-size:50px;
+    font-family: 'Nabla';
+    color:black;
+}
+button{
+    display: inline-block;
+  padding: 15px 30px;
+  font-size: 24px;
+  cursor: pointer;
+  justify-content: center;
+  border:none;
+  border-radius: 10px;
+ background-image: linear-gradient(to bottom right , pink , skyblue , rgb(230, 209, 230), rgb(253, 253, 181));
+}
+button:hover{
+    background-image: linear-gradient(to bottom right , skyblue , pink , rgb(253, 253, 181), rgb(230, 209, 230));
+}
